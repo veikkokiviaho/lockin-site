@@ -60,3 +60,8 @@ html[lang=fi] [data-l=en],html[lang=en] [data-l=fi]{display:none!important}
 .faq p{color:var(--muted);margin:10px 0 0}
 .final{text-align:center;padding:70px 0}
 .num{font-size:40px}
+.hero h1.hook{font-size:clamp(46px,8.5vw,96px);letter-spacing:-3px;line-height:.98;margin:30px 0 18px}
+.hero h1.hook span{color:var(--gold);text-shadow:0 0 40px rgba(77,163,255,.55)}
+.hero .icon{width:96px!important;height:96px!important;border-radius:24px!important}
+.pills{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:22px}
+.pills span{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:999px;padding:8px 16px;font-size:14px;font-weight:700;color:#DDE4F7}
